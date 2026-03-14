@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>[KHN] NarutoRP - MOTD</title>
+  <link href="https://fonts.cdnfonts.com/css/ninja-naruto" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: url('https://i.imgur.com/YVZ4NoS.jpeg') no-repeat center center fixed;
+      background-size: cover;
+      font-family: 'Ninja Naruto', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+
+    .scroll-wrapper {
+      background: url('https://i.imgur.com/FZVaNQa.png') no-repeat center center;
+      background-size: contain;
+      width: 70vw;
+      height: 80vh;
+      position: relative;
+    }
+
+    .scroll-content {
+      position: absolute;
+      top: 10%;
+      left: 12%;
+      width: 76%;
+      height: 80%;
+      color: #111;
+    }
+
+    .header {
+      text-align: center;
+      font-size: 32px;
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .rules {
+      position: absolute;
+      top: 60px; /* moved just below the header */
+      left: 50%;
+      transform: translateX(-50%);
+      text-align: center;
+      font-size: 16px;
+    }
+
+    .rules h2 {
+      margin-bottom: 6px;
+    }
+
+    .rules ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .rules li {
+      margin: 2px 0;
+    }
+
+    .discord {
+      position: absolute;
+      bottom: 75px;
+      left: 125px;
+      font-size: 16px;
+    }
+
+    .staff {
+      position: absolute;
+      bottom: 75px;
+      right: 20px;
+      font-size: 16px;
+      text-align: right;
+    }
+
+    a {
+      color: #e63946;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-wrapper">
+    <div class="scroll-content">
+      <div class="header">[KHN] NarutoRP</div>
+
+      <div class="rules">
+        <h2>Server Rules</h2>
+        <ul>
+          <li>1. Example</li>
+          <li>2. Example</li>
+          <li>3. Example</li>
+        </ul>
+      </div>
+
+      <div class="discord">
+        <strong>JOIN OUR DISCORD</strong><br>
+        <a href="https://discord.gg/example" target="_blank">discord.gg/example</a>
+      </div>
+
+      <div class="staff">
+        <strong>STAFF</strong><br>
+        Owner: Stovepipe<br>
+        Head Admin: Sasuke Senpai
+      </div>
+    </div>
+  </div>
+</body>
+</html>
